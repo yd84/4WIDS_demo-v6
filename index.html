@@ -50,14 +50,18 @@ body { background: #202326; }
   display: flex;
   flex-direction: column;
   min-height: 0;
-  padding: 33px 27px 0;
+  padding: 0 27px;
   background: #f8f9fa;
   border-right: 1px solid #c4c8cc;
   user-select: none;
 }
 h1 {
+  flex: 0 0 97px;
+  display: grid;
+  place-items: center;
   margin: 0;
-  font-size: 28px;
+  text-align: center;
+  font-size: 31px;
   line-height: 1.29;
   font-weight: 600;
   letter-spacing: .015em;
@@ -67,7 +71,7 @@ h1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: end;
-  padding: 28px 0 22px;
+  padding-bottom: 22px;
   border-bottom: 1px solid var(--hairline);
 }
 .metric-label { color: var(--secondary); font-size: 15px; line-height: 21px; font-weight: 500; }
@@ -145,10 +149,10 @@ h1 {
 .hint-count[hidden] { display: none; }
 #hint[data-mode=auto]::before {
   content: "";
-  width: 17px;
-  height: 17px;
-  background: var(--blue);
-  clip-path: polygon(9% 90%,39% 10%,61% 10%,91% 90%,66% 90%,53% 40%,47% 40%,34% 90%);
+  width: 15px;
+  height: 13px;
+  background: linear-gradient(0deg, #267dc5, #71bde7);
+  clip-path: polygon(18% 100%, 49% 3%, 74% 3%, 85% 100%);
 }
 #legend {
   flex: 0 0 var(--panel-footer-height);
